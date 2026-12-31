@@ -1,0 +1,17 @@
+contract_id,renewal_date,bucket,first_seen,owner,priority,notice_date,annual_gbp,draft
+CR-001,2026-12-31,0-30,2026-12-31,Technology,Missed,2026-12-01,24000,Review Asterfield Cloud with Technology. Notice deadline 2026-12-01. Renewal date 2026-12-31. Confirm the decision and record the outcome.
+CR-010,2027-02-14,31-60,2026-12-31,Operations,Missed,2026-12-16,30000,Review Thornbay Facilities with Operations. Notice deadline 2026-12-16. Renewal date 2027-02-14. Confirm the decision and record the outcome.
+CR-002,2027-01-06,0-30,2026-12-31,Operations,Missed,2026-12-23,7800,Review Finchgrove Print with Operations. Notice deadline 2026-12-23. Renewal date 2027-01-06. Confirm the decision and record the outcome.
+CR-004,2027-01-15,0-30,2026-12-31,Technology,Today,2026-12-31,42000,Review Slatehaven Systems with Technology. Notice deadline 2026-12-31. Renewal date 2027-01-15. Confirm the decision and record the outcome.
+CR-008,2027-01-31,31-60,2026-12-31,Technology,Next 7 days,2027-01-01,48000,Review Orchard Link Data with Technology. Notice deadline 2027-01-01. Renewal date 2027-01-31. Confirm the decision and record the outcome.
+CR-013,2027-03-02,61-90,2026-12-31,Technology,Next 7 days,2027-01-01,72000,Review Harbourlight Compute with Technology. Notice deadline 2027-01-01. Renewal date 2027-03-02. Confirm the decision and record the outcome.
+CR-003,2027-01-12,0-30,2026-12-31,Marketing,Next 7 days,2027-01-05,15600,Review Kestrel Lane Media with Marketing. Notice deadline 2027-01-05. Renewal date 2027-01-12. Confirm the decision and record the outcome.
+CR-005,2027-01-21,0-30,2026-12-31,Operations,Next 7 days,2027-01-07,12600,Review Briarloop Services with Operations. Notice deadline 2027-01-07. Renewal date 2027-01-21. Confirm the decision and record the outcome.
+CR-006,2027-01-23,0-30,2026-12-31,Marketing,Upcoming,2027-01-08,18000,Review Mossfield Studio with Marketing. Notice deadline 2027-01-08. Renewal date 2027-01-23. Confirm the decision and record the outcome.
+CR-009,2027-02-07,31-60,2026-12-31,Finance,Upcoming,2027-01-08,14400,Review Redfern Ledger with Finance. Notice deadline 2027-01-08. Renewal date 2027-02-07. Confirm the decision and record the outcome.
+CR-007,2027-01-30,0-30,2026-12-31,Operations,Upcoming,2027-01-16,36000,Review Alderquay Freight with Operations. Notice deadline 2027-01-16. Renewal date 2027-01-30. Confirm the decision and record the outcome.
+CR-011,2027-02-19,31-60,2026-12-31,Marketing,Upcoming,2027-01-20,21600,Review Riverfern Creative with Marketing. Notice deadline 2027-01-20. Renewal date 2027-02-19. Confirm the decision and record the outcome.
+CR-012,2027-03-01,31-60,2026-12-31,Finance,Upcoming,2027-01-30,28800,Review Juniper Vale Audit with Finance. Notice deadline 2027-01-30. Renewal date 2027-03-01. Confirm the decision and record the outcome.
+CR-016,2027-03-31,61-90,2026-12-31,People,Upcoming,2027-01-30,33600,Review Mapleforge Benefits with People. Notice deadline 2027-01-30. Renewal date 2027-03-31. Confirm the decision and record the outcome.
+CR-014,2027-03-08,61-90,2026-12-31,Operations,Upcoming,2027-02-06,43200,Review Oakmist Fulfilment with Operations. Notice deadline 2027-02-06. Renewal date 2027-03-08. Confirm the decision and record the outcome.
+CR-015,2027-03-16,61-90,2026-12-31,People,Upcoming,2027-02-14,9600,Review Birchpath Learning with People. Notice deadline 2027-02-14. Renewal date 2027-03-16. Confirm the decision and record the outcome.

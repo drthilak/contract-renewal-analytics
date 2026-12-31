@@ -1,0 +1,20 @@
+# Only the reviewed fictional example belongs in version control.
+outputs*/
+private/
+data/
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.csv
+!contracts.csv
+!reminders.csv
+*.pdf
+!sample_contracts.pdf
+!Contract-Renewal-Final-Report.pdf
+!Contract-Renewal-Poster.pdf

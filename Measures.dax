@@ -1,0 +1,33 @@
+// Create each measure separately on Contracts. Blank lines separate definitions.
+Snapshot Date =
+MAX ( Contracts[as_of] )
+
+Contracts Due =
+COALESCE ( SUM ( Contracts[in_window] ), 0 )
+
+Annual Value Due =
+COALESCE (
+    CALCULATE ( SUM ( Contracts[annual_gbp] ), KEEPFILTERS ( Contracts[in_window] = 1 ) ),
+    0
+)
+
+Contracts At Risk =
+COALESCE ( SUM ( Contracts[at_risk] ), 0 )
+
+Annual Value At Risk =
+COALESCE ( SUM ( Contracts[at_risk_gbp] ), 0 )
+
+Share At Risk =
+DIVIDE ( [Annual Value At Risk], [Annual Value Due] )
+
+Overdue Contracts =
+COALESCE (
+    CALCULATE ( COUNTROWS ( Contracts ), KEEPFILTERS ( Contracts[bucket] = "Overdue" ) ),
+    0
+)
+
+Overdue Annual Value =
+COALESCE (
+    CALCULATE ( SUM ( Contracts[annual_gbp] ), KEEPFILTERS ( Contracts[bucket] = "Overdue" ) ),
+    0
+)

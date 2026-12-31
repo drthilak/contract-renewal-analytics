@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-31",
+  "all": {
+    "count": 24,
+    "annual_gbp": 666000
+  },
+  "within_90": {
+    "count": 16,
+    "annual_gbp": 457200
+  },
+  "at_risk": {
+    "count": 8,
+    "annual_gbp": 252000
+  },
+  "Overdue": {
+    "count": 2,
+    "annual_gbp": 28200
+  },
+  "0-30": {
+    "count": 7,
+    "annual_gbp": 156000
+  },
+  "31-60": {
+    "count": 5,
+    "annual_gbp": 142800
+  },
+  "61-90": {
+    "count": 4,
+    "annual_gbp": 158400
+  },
+  "Later": {
+    "count": 3,
+    "annual_gbp": 96600
+  },
+  "Closed": {
+    "count": 3,
+    "annual_gbp": 84000
+  }
+}

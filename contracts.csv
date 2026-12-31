@@ -1,0 +1,25 @@
+contract_id,supplier,owner,renewal_date,notice_days,annual_gbp,payment_terms,status,notice_date,days_to_renewal,bucket,priority,as_of,in_window,at_risk,at_risk_gbp
+CR-018,Larkshore Storage,Operations,2026-12-19,30,19800,Net 45,Open,2026-11-19,-12,Overdue,Missed,2026-12-31,0,0,0
+CR-017,Ridgepath Advisory,Finance,2026-12-30,30,8400,Net 30,Open,2026-11-30,-1,Overdue,Missed,2026-12-31,0,0,0
+CR-001,Asterfield Cloud,Technology,2026-12-31,30,24000,Net 30,Open,2026-12-01,0,0-30,Missed,2026-12-31,1,1,24000
+CR-023,Fernstone Mobility,Operations,2027-02-11,60,18000,Net 30,Cancelled,2026-12-13,42,Closed,Closed,2026-12-31,0,0,0
+CR-010,Thornbay Facilities,Operations,2027-02-14,60,30000,Net 60,Open,2026-12-16,45,31-60,Missed,2026-12-31,1,1,30000
+CR-022,Westcairn Accounts,Finance,2027-01-19,30,12000,Net 45,Renewed,2026-12-20,19,Closed,Closed,2026-12-31,0,0,0
+CR-002,Finchgrove Print,Operations,2027-01-06,14,7800,Net 14,Open,2026-12-23,6,0-30,Missed,2026-12-31,1,1,7800
+CR-004,Slatehaven Systems,Technology,2027-01-15,15,42000,Net 30,Open,2026-12-31,15,0-30,Today,2026-12-31,1,1,42000
+CR-008,Orchard Link Data,Technology,2027-01-31,30,48000,Net 30,Open,2027-01-01,31,31-60,Next 7 days,2026-12-31,1,1,48000
+CR-013,Harbourlight Compute,Technology,2027-03-02,60,72000,Net 30,Open,2027-01-01,61,61-90,Next 7 days,2026-12-31,1,1,72000
+CR-003,Kestrel Lane Media,Marketing,2027-01-12,7,15600,Net 30,Open,2027-01-05,12,0-30,Next 7 days,2026-12-31,1,1,15600
+CR-005,Briarloop Services,Operations,2027-01-21,14,12600,Net 45,Open,2027-01-07,21,0-30,Next 7 days,2026-12-31,1,1,12600
+CR-006,Mossfield Studio,Marketing,2027-01-23,15,18000,Net 30,Open,2027-01-08,23,0-30,Upcoming,2026-12-31,1,0,0
+CR-009,Redfern Ledger,Finance,2027-02-07,30,14400,Net 30,Open,2027-01-08,38,31-60,Upcoming,2026-12-31,1,0,0
+CR-007,Alderquay Freight,Operations,2027-01-30,14,36000,Net 45,Open,2027-01-16,30,0-30,Upcoming,2026-12-31,1,0,0
+CR-011,Riverfern Creative,Marketing,2027-02-19,30,21600,Net 30,Open,2027-01-20,50,31-60,Upcoming,2026-12-31,1,0,0
+CR-024,Sparrowmere Labs,Technology,2027-03-29,60,54000,Net 30,Renewed,2027-01-28,88,Closed,Closed,2026-12-31,0,0,0
+CR-012,Juniper Vale Audit,Finance,2027-03-01,30,28800,Net 45,Open,2027-01-30,60,31-60,Upcoming,2026-12-31,1,0,0
+CR-016,Mapleforge Benefits,People,2027-03-31,60,33600,Net 30,Open,2027-01-30,90,61-90,Upcoming,2026-12-31,1,0,0
+CR-019,Seaflint Networks,Technology,2027-04-01,60,60000,Net 30,Open,2027-01-31,91,Later,Upcoming,2026-12-31,0,0,0
+CR-014,Oakmist Fulfilment,Operations,2027-03-08,30,43200,Net 45,Open,2027-02-06,67,61-90,Upcoming,2026-12-31,1,0,0
+CR-015,Birchpath Learning,People,2027-03-16,30,9600,Net 30,Open,2027-02-14,75,61-90,Upcoming,2026-12-31,1,0,0
+CR-020,Birchway Insight,Marketing,2027-05-05,30,25200,Net 30,Open,2027-04-05,125,Later,Upcoming,2026-12-31,0,0,0
+CR-021,Fablecross Events,People,2027-06-14,45,11400,Net 14,Open,2027-04-30,165,Later,Upcoming,2026-12-31,0,0,0
